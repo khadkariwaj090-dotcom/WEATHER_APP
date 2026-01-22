@@ -1,0 +1,73 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body { 
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#styling {
+    background-image: url("https://pics.craiyon.com/2023-11-16/BjUZcXlZRQWOWgYFMXELWw.webp");
+    padding: 25px 30px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+label {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+#input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+#buttonsearch {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #00b4d8;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#buttonsearch:hover {
+    background-color: #90dbf4;
+}
+
+#result {
+    margin-top: 15px;
+    color: white;
+    font-size: 18px;
+}
+
+
+#error {
+    margin-top: 10px;
+    color: #ff6b6b;
+    font-size: 14px;
+}
